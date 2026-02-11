@@ -18,8 +18,8 @@ struct AddExpenseView: View {
                 Button("Save") {
                     // ❌ Force unwrap
                     // ❌ No validation
-                    let value = Double(amount)!
-                    viewModel.addExpense(title: title, amount: value)
+                    let value = Double(amount)
+                    viewModel.addExpense(title: title, amount: value!)
                 }
             }
             .navigationTitle("Add Expense")
